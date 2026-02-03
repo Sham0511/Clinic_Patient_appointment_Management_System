@@ -10,8 +10,9 @@ import com.clinic.dao.AppointmentDAO;
 import com.clinic.dao.PatientDAO;
 import com.clinic.util.ActiveAppointmentException;
 import com.clinic.util.AppointmentSlotUnavailableException;
-import com.clinic.util.DBUtil;
 import com.clinic.util.ValidationException;
+
+import in.kce.book.util.DBUtil;
 
 public class ClinicService {
 

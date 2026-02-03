@@ -5,7 +5,8 @@ import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 
 import com.clinic.bean.Appointment;
-import com.clinic.util.DBUtil;
+
+import in.kce.book.util.DBUtil;
 
 public class AppointmentDAO {
 

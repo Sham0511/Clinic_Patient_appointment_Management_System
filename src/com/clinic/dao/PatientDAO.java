@@ -7,7 +7,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 import com.clinic.bean.Patient;
-import com.clinic.util.DBUtil;
+
+import in.kce.book.util.DBUtil;
 
 public class PatientDAO {
 
